@@ -11,13 +11,13 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@github/copilot": "^1.0.17",
+    "@github/copilot": "^1.0.43",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "@types/node": "^25.3.3",
     "openai": "^6.17.0",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.18",
-    "yaml": "^2.8.2"
+    "vitest": "^4.1.8",
+    "yaml": "^2.9.0"
   }
 }
